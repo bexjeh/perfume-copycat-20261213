@@ -3,14 +3,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = `Second Skin, After Coco — 30 ml homemade echo of Coco Mademoiselle
-You need: a 30 ml glass spray bottle, mini funnel, 27 ml perfumer's alcohol (or 190-proof vodka), and these fragrance oils.
-Base first, into the bottle: patchouli 4 drops, vetiver 3, vanilla 6, white musk 8.
-Heart next: May rose 8 drops, jasmine 6, lychee 5.
-Top, but only half now: Sicilian orange 7 drops, bergamot 6. Save the other half (7 + 6) for tomorrow — citrus added after the rest keeps its first-spray sparkle instead of going flat.
-Funnel in the alcohol, cap, shake 30 seconds. Rest overnight in a cool dark cupboard, add the saved citrus, shake again.
-Spray a paper strip, wait 10 minutes, then your wrist. Too flat? Add 3 drops orange. Too sharp? Add 2 vanilla, 2 musk.
-Patch-test; keep from flame and eyes.`;
+const entry = `Weekend Mademoiselle — a 30 ml Coco-inspired perfume to mix this afternoon
+You need: 30 ml spray bottle, kitchen funnel, 27 ml high-proof vodka, nine craft-shop fragrance oils.
+1. Base first: patchouli 7 drops, vetiver 3, vanilla 5, white musk 6.
+2. Heart: May rose 9, jasmine 7, lychee 5 — lychee keeps the rose juicy, not soapy.
+3. Top, half now: Sicilian orange 5, bergamot 4; funnel in the vodka, cap, shake 30 seconds.
+Rest 1 hour in a dark cupboard, add the saved orange 5 and bergamot 4, shake again: late citrus stays bright.
+At about 10% strength it sparkles with orange and bergamot, blooms rose-jasmine with lychee, then warms to patchouli, vanilla and musk.
+Test on paper for 10 minutes, then wrist. Too sharp: +2 vanilla; too flat: +3 orange. Patch-test; avoid flame and eyes.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
